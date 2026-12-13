@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inti OS 2.0 — Rápido, fácil y sin telemetría</title>
+    <meta
+      name="description"
+      content="Inti OS 2.0: un sistema operativo libre y gratuito, fácil como lo que ya conoces, rápido en equipos modestos y sin telemetría. Descárgalo gratis."
+    />
+    <meta name="theme-color" content="#0b1026" />
+    <meta property="og:title" content="Inti OS 2.0 — El sol sale para todos los equipos" />
+    <meta
+      property="og:description"
+      content="Libre, gratuito, en español, rápido en equipos modestos y sin telemetría."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <a class="saltar" href="#descargar">Ir a la descarga</a>
+
+    <header class="barra" id="barra">
+      <a class="marca" href="#inicio" aria-label="Inti OS, inicio">
+        <img src="./favicon.svg" alt="" width="28" height="28" />
+        <span>Inti OS</span>
+      </a>
+      <nav class="menu" aria-label="Secciones">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#privacidad">Privacidad</a>
+        <a href="#rendimiento">Rendimiento</a>
+        <a href="#requisitos">Requisitos</a>
+      </nav>
+      <a class="boton boton-chico" data-descarga href="#descargar">Descargar</a>
+    </header>
+
+    <main>
+      <!-- Escena del sol: alto de varias pantallas; el sol sigue al desplazamiento -->
+      <section class="escena" id="inicio" aria-label="Presentación de Inti OS">
+        <div class="escena-fija">
+          <div class="cielo" aria-hidden="true"></div>
+          <canvas class="estrellas" id="estrellas" aria-hidden="true"></canvas>
+
+          <div class="sol" id="sol" aria-hidden="true">
+            <div class="sol-halo"></div>
+            <div class="sol-rayos"></div>
+            <div class="sol-disco"></div>
+          </div>
+
+          <svg class="montes" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+            <path class="monte monte-lejos"
+              d="M0 250 L90 190 L170 228 L260 150 L340 205 L430 120 L520 196 L600 160 L700 225 L790 132 L880 200 L960 168 L1060 230 L1150 142 L1240 210 L1330 170 L1440 220 L1440 400 L0 400 Z" />
+            <path class="monte monte-medio"
+              d="M0 300 L120 236 L210 270 L320 200 L420 268 L520 230 L640 290 L760 214 L860 276 L980 236 L1090 296 L1200 226 L1310 280 L1440 248 L1440 400 L0 400 Z" />
+            <path class="monte monte-cerca"
+              d="M0 340 L150 300 L260 330 L400 286 L540 336 L700 304 L840 342 L990 300 L1130 336 L1280 306 L1440 330 L1440 400 L0 400 Z" />
+          </svg>
+
+          <div class="frases">
+            <div class="frase frase-portada" data-desde="0" data-hasta="0.2">
+              <p class="antetitulo">Inti OS 2.0 · «Inti» es «sol» en quechua</p>
+              <h1>El sol sale para<br />todos los equipos.</h1>
+              <p class="bajada">
+                Un sistema operativo libre y gratuito: fácil como lo que ya conoces,
+                rápido en equipos modestos y sin telemetría.
+              </p>
+              <p class="pista">Desliza hacia abajo <span aria-hidden="true">↓</span></p>
+            </div>
+
+            <div class="frase" data-desde="0.24" data-hasta="0.45">
+              <p class="antetitulo">Fácil</p>
+              <h2>Te sientes en casa<br />desde el primer minuto.</h2>
+              <p class="bajada">
+                La barra, el Dock y los atajos que ya conoces de Windows:
+                Win+E abre tus archivos, Win+D muestra el escritorio y Alt+F4 cierra.
+              </p>
+            </div>
+
+            <div class="frase" data-desde="0.49" data-hasta="0.7">
+              <p class="antetitulo">Privado</p>
+              <h2>Lo que haces<br />no sale de tu equipo.</h2>
+              <p class="bajada">
+                Sin telemetría: Inti no envía a nadie lo que haces.
+                Tus archivos y tus datos son tuyos.
+              </p>
+            </div>
+
+            <div class="frase" data-desde="0.74" data-hasta="0.9">
+              <p class="antetitulo">Rápido</p>
+              <h2>Rinde incluso en un<br />portátil de hace años.</h2>
+              <p class="bajada">
+                Optimizado para arrancar pronto y gastar poca memoria.
+                Funciona desde 2 GB de RAM y también sin tarjeta gráfica.
+              </p>
+            </div>
+
+            <div class="frase frase-final" data-desde="0.92" data-hasta="1.2">
+              <h2>Ya anocheció.<br />Mañana, tu equipo amanece con Inti.</h2>
+              <a class="boton boton-grande" data-descarga href="#descargar">Descargar gratis <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Descarga destacada: justo cuando el sol se ha puesto -->
+      <section class="descarga" id="descargar" aria-labelledby="titulo-descarga">
+        <div class="descarga-caja revelar">
+          <img class="descarga-logo" src="./favicon.svg" alt="" width="72" height="72" />
+          <h2 id="titulo-descarga">Descarga Inti OS 2.0</h2>
+          <p class="descarga-texto">Gratis, sin registro y sin letra pequeña.</p>
+
+          <a class="boton boton-grande" data-descarga
+             href="https://sourceforge.net/projects/inti-os/files/release/inti-os-2.0-x86_64.iso/download"
+             rel="noopener">
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+              <path fill="currentColor" d="M11 3h2v9.6l3.3-3.3 1.4 1.4L12 16.4l-5.7-5.7 1.4-1.4 3.3 3.3V3zM5 18h14v2H5z" />
+            </svg>
+            Descargar la ISO
+          </a>
+          <p class="descarga-ficha">inti-os-2.0-x86_64.iso · 3,2 GB · PC de 64 bits</p>
+
+          <details class="suma">
+            <summary>Comprobar la descarga (SHA-256)</summary>
+            <div class="suma-fila">
+              <code id="suma">8e3ac6d8950f1d94d91adbfe2dec80d41af7ff75bf0f9abd94708d2f70dd9265</code>
+              <button class="boton-copiar" type="button" data-copiar="suma">Copiar</button>
+            </div>
+            <p>En Linux: <code>sha256sum inti-os-2.0-x86_64.iso</code> · En Windows:
+              <code>certutil -hashfile inti-os-2.0-x86_64.iso SHA256</code></p>
+          </details>
+        </div>
+      </section>
+
+      <section class="seccion" id="beneficios" aria-labelledby="titulo-beneficios">
+        <p class="antetitulo revelar">Beneficios</p>
+        <h2 class="revelar" id="titulo-beneficios">Todo lo que necesitas, nada que te estorbe.</h2>
+        <div class="tarjetas">
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">⌂</span>
+            <h3>Como en casa</h3>
+            <p>Menú de inicio, barra y atajos de Windows. Si vienes de Windows, no tienes que aprender de nuevo.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">◎</span>
+            <h3>Sin telemetría</h3>
+            <p>Inti no envía datos de uso a nadie. Ni estadísticas, ni informes automáticos.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">⚡</span>
+            <h3>Ligero y rápido</h3>
+            <p>Arranca pronto y gasta poca memoria, incluso en un Celeron o en un portátil de hace años.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">▤</span>
+            <h3>Listo para trabajar</h3>
+            <p>Firefox y LibreOffice ya vienen instalados. En Discover tienes miles de programas libres más, a un clic.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">⛨</span>
+            <h3>Seguro</h3>
+            <p>Cortafuegos y AppArmor incluidos. Te pide la contraseña antes de cada cambio importante.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <span class="tarjeta-icono" aria-hidden="true">✦</span>
+            <h3>Hecho a medida</h3>
+            <p>Explorador de archivos, Música, Fotos, Monitor de recursos y Ajustes, diseñados para Inti OS y en español.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion seccion-oscura" id="privacidad" aria-labelledby="titulo-privacidad">
+        <div class="dos-columnas">
+          <div>
+            <p class="antetitulo revelar">Privacidad</p>
+            <h2 class="revelar" id="titulo-privacidad">Tu equipo es tuyo.</h2>
+            <p class="revelar texto-grande">
+              Muchos sistemas envían en segundo plano qué programas abres, cuánto tiempo los usas
+              o cuándo fallan. Inti no. Es ideal para colegios y laboratorios de cómputo,
+              donde los datos de los alumnos no deberían salir del aula.
+            </p>
+          </div>
+          <ul class="lista-checks revelar">
+            <li><strong>Ningún dato de uso</strong> sale de tu equipo: Inti no tiene telemetría.</li>
+            <li><strong>Firefox y Thunderbird</strong> vienen con la telemetría y los «estudios» desactivados por política.</li>
+            <li><strong>Sin informes automáticos de fallos.</strong> Si quieres pedir ayuda, el Informe del equipo prepara un archivo (sin contraseñas ni redes) que revisas y envías tú.</li>
+            <li><strong>Nada cambia a escondidas:</strong> instalar, actualizar o abrir un puerto siempre pide tu contraseña en una ventana «Por tu seguridad…».</li>
+            <li><strong>Cortafuegos activado</strong> y AppArmor desde el primer arranque.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="seccion" id="rendimiento" aria-labelledby="titulo-rendimiento">
+        <p class="antetitulo revelar">Rendimiento</p>
+        <h2 class="revelar" id="titulo-rendimiento">Menos procesos de fondo, más equipo para ti.</h2>
+        <div class="cifras">
+          <div class="cifra revelar">
+            <span class="cifra-valor">2 GB</span>
+            <span class="cifra-texto">de memoria bastan para usarlo</span>
+          </div>
+          <div class="cifra revelar">
+            <span class="cifra-valor">0</span>
+            <span class="cifra-texto">servicios de telemetría gastando CPU y red</span>
+          </div>
+          <div class="cifra revelar">
+            <span class="cifra-valor">Sin GPU</span>
+            <span class="cifra-texto">también funciona: modo «equipo ligero» automático</span>
+          </div>
+        </div>
+        <div class="tarjetas tarjetas-dos">
+          <article class="tarjeta revelar">
+            <h3>Apps nativas, no páginas web disfrazadas</h3>
+            <p>Las aplicaciones propias de Inti están hechas en C++ y Qt: abren al instante y gastan poca memoria.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <h3>Solo lo esencial</h3>
+            <p>Arranca con lo necesario. Lo que no usas, ni se instala ni se queda abierto en segundo plano.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <h3>Se adapta a tu equipo</h3>
+            <p>Con tarjeta gráfica, escritorio con efectos y animaciones. Sin ella, un escritorio ligero que no se arrastra.</p>
+          </article>
+          <article class="tarjeta revelar">
+            <h3>Tú controlas el arranque</h3>
+            <p>El Monitor de recursos (Ctrl+Mayús+Esc) muestra qué gasta y qué se abre solo al entrar, para desactivarlo.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="seccion seccion-oscura" id="requisitos" aria-labelledby="titulo-requisitos">
+        <div class="dos-columnas">
+          <div>
+            <p class="antetitulo revelar">Requisitos</p>
+            <h2 class="revelar" id="titulo-requisitos">Probablemente tu equipo ya sirve.</h2>
+            <table class="tabla revelar">
+              <tbody>
+                <tr><th scope="row">Procesador</th><td>PC de 64 bits (x86_64)</td></tr>
+                <tr><th scope="row">Memoria</th><td>2 GB de RAM como mínimo</td></tr>
+                <tr><th scope="row">Disco</th><td>8 GB libres; 20 GB para instalarlo junto a Windows</td></tr>
+                <tr><th scope="row">Gráfica</th><td>Cualquiera, o ninguna</td></tr>
+                <tr><th scope="row">Para instalar</th><td>Una memoria USB de 4 GB o más</td></tr>
+              </tbody>
+            </table>
+            <p class="nota revelar">Desactiva el Arranque seguro (Secure Boot) en la BIOS antes de arrancar desde la USB.</p>
+          </div>
+          <div>
+            <p class="antetitulo revelar">Cómo instalarlo</p>
+            <ol class="pasos revelar">
+              <li><strong>Descarga</strong> la ISO con el botón de arriba.</li>
+              <li><strong>Grábala</strong> en una USB con balenaEtcher (Windows, macOS o Linux).</li>
+              <li><strong>Arranca</strong> desde la USB: puedes probar Inti sin tocar tu disco.</li>
+              <li><strong>Pulsa Instalar</strong> y sigue el asistente; te deja revisarlo todo antes de cambiar nada.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="final" aria-labelledby="titulo-final">
+        <h2 class="revelar" id="titulo-final">Dale una segunda vida a tu equipo.</h2>
+        <a class="boton boton-grande revelar" data-descarga
+           href="https://sourceforge.net/projects/inti-os/files/release/inti-os-2.0-x86_64.iso/download"
+           rel="noopener">Descargar Inti OS 2.0</a>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>Inti OS es software libre y gratuito. «Inti» significa «sol» en quechua.</p>
+      <p><a href="https://sourceforge.net/projects/inti-os/" rel="noopener">Proyecto en SourceForge</a></p>
+    </footer>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -33,12 +33,11 @@ npm run preview    # sirve dist/ para revisarla
 
 ## Despliegue
 
-- **GitHub Pages:** `.github/workflows/desplegar.yml` publica cada push a
-  `main`. Hay que activarlo una vez en *Settings → Pages → Source: GitHub
-  Actions*.
-- **Vercel / Netlify / Cloudflare Pages:** importar el repositorio; orden
-  `npm run build`, carpeta `dist`.
-- **Cualquier servidor:** copiar el contenido de `dist/` (rutas relativas).
+Publicada en **Vercel**, que detecta Vite solo: cada push a `main` se
+despliega automáticamente (orden `npm run build`, carpeta `dist`).
+
+También sirve en Netlify, Cloudflare Pages o cualquier servidor: basta con
+copiar el contenido de `dist/` (usa rutas relativas).
 
 ## Opiniones
 

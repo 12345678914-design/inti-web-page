@@ -289,6 +289,60 @@ h1, h2, h3 { line-height: 1.1; letter-spacing: -0.02em; margin: 0; }
 }
 .pie p { margin: .3rem 0; }
 
+/* -------------------------------------------------------------- captura -- */
+.seccion-captura { background: linear-gradient(to bottom, var(--noche), #1a2150 55%, var(--claro) 55%); color: #fff; }
+.seccion-captura h2 { color: #fff; }
+.captura { margin: 2.6rem auto 0; }
+.captura-marco {
+  border-radius: 16px; overflow: hidden; background: #0f1533;
+  box-shadow: 0 40px 100px rgb(0 0 0 / .45), 0 0 0 1px rgb(255 255 255 / .08);
+}
+.captura-barra { display: flex; gap: 7px; padding: 11px 14px; background: #1d2552; }
+.captura-barra span { width: 12px; height: 12px; border-radius: 50%; background: #ff5f57; }
+.captura-barra span:nth-child(2) { background: #febc2e; }
+.captura-barra span:nth-child(3) { background: #28c840; }
+.captura img { width: 100%; height: auto; }
+.captura figcaption { margin-top: 1rem; text-align: center; font-size: .88rem; color: var(--texto-suave); }
+
+/* ------------------------------------------------------------- opiniones -- */
+.opiniones { margin-top: 2.4rem; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.opiniones-vacio { grid-column: 1 / -1; text-align: center; padding: 2.6rem 1.8rem; }
+.opiniones-vacio p { max-width: 38rem; margin: .8rem auto 1.6rem; color: var(--texto-suave); font-size: 1.05rem; }
+.opiniones-icono {
+  width: 52px; height: 52px; margin: 0 auto; display: grid; place-items: center;
+  border-radius: 16px; font-size: 1.5rem; color: #b4520f;
+  background: linear-gradient(135deg, #fff1cc, #ffd9a8);
+}
+.opinion-estrellas { color: var(--oro); font-size: 1.3rem; letter-spacing: .15em; }
+.opinion blockquote { margin: .7rem 0 1rem; font-size: 1.05rem; }
+.opinion figcaption { color: var(--texto-suave); font-size: .92rem; }
+.opinion figcaption a { font-weight: 700; color: var(--texto); }
+.descarga-legal { margin: .5rem 0 0; font-size: .82rem; opacity: .6; }
+
+/* ----------------------------------------------------------------- legal -- */
+.pagina-legal { background: var(--claro); }
+.legal {
+  max-width: 760px; margin: 0 auto;
+  padding: 7.5rem clamp(1.25rem, 5vw, 2rem) 5rem;
+  font-size: 1.05rem;
+}
+.legal h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.legal h2 { font-size: 1.35rem; margin: 2.6rem 0 .8rem; scroll-margin-top: 5.5rem; }
+.legal section { scroll-margin-top: 5.5rem; }
+.legal p, .legal li { color: #34314a; }
+.legal li { margin: .35rem 0; }
+.legal-indice li { margin: 0 0 .45rem; break-inside: avoid; }
+.legal a { color: #b4520f; }
+.legal code { background: rgb(29 27 42 / .07); padding: .1rem .35rem; border-radius: 6px; font-size: .9em; }
+.legal-fecha { margin-top: .8rem; color: var(--texto-suave); font-size: .92rem; }
+.legal-indice {
+  margin-top: 2rem; padding: 1.2rem 1.5rem; border-radius: var(--radio);
+  background: #fff; border: 1px solid rgb(29 27 42 / .08);
+}
+.legal-indice ol { margin: 0; padding-left: 1.3rem; columns: 2 16rem; column-gap: 2rem; }
+.legal-indice a { color: var(--texto); text-decoration: none; }
+.legal-indice a:hover { color: #b4520f; text-decoration: underline; }
+
 /* -------------------------------------------------------------- aparecer -- */
 .revelar { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
 .revelado { opacity: 1; transform: none; }

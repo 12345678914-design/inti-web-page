@@ -23,6 +23,9 @@ npm run preview    # sirve dist/ para revisarla
 | Archivo | Qué hace |
 |---|---|
 | `index.html` | Contenido y secciones |
+| `terminos.html` | Términos y condiciones |
+| `src/opiniones.ts` | Opiniones de usuarios (solo reales, con enlace a la fuente) |
+| `public/capturas/` | Captura real del escritorio (QEMU, ISO 2.0) |
 | `src/escena.ts` | Sol, cielo y frases según el desplazamiento |
 | `src/estrellas.ts` | Cielo estrellado (canvas) |
 | `src/main.ts` | Barra, apariciones y botón «Copiar» de la suma SHA-256 |
@@ -36,6 +39,13 @@ npm run preview    # sirve dist/ para revisarla
 - **Vercel / Netlify / Cloudflare Pages:** importar el repositorio; orden
   `npm run build`, carpeta `dist`.
 - **Cualquier servidor:** copiar el contenido de `dist/` (rutas relativas).
+
+## Opiniones
+
+La sección muestra una invitación a opinar en SourceForge hasta que haya
+opiniones reales. Para mostrarlas, añádelas a `OPINIONES` en
+`src/opiniones.ts` con su enlace de origen. **No se inventan opiniones:**
+los testimonios falsos son publicidad engañosa.
 
 ## Al publicar una ISO nueva
 

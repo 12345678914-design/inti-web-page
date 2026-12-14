@@ -1,5 +1,9 @@
 import "./style.css";
 import { Escena } from "./escena";
+import { pintarOpiniones } from "./opiniones";
+
+const listaOpiniones = document.getElementById("lista-opiniones");
+if (listaOpiniones) pintarOpiniones(listaOpiniones);
 
 const escena = document.querySelector<HTMLElement>(".escena");
 if (escena) new Escena(escena);

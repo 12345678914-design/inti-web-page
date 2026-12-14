@@ -118,6 +118,7 @@
             Descargar la ISO
           </a>
           <p class="descarga-ficha">inti-os-2.0-x86_64.iso · 3,2 GB · PC de 64 bits</p>
+          <p class="descarga-legal">Al descargar aceptas los <a href="./terminos.html">términos y condiciones</a>.</p>
 
           <details class="suma">
             <summary>Comprobar la descarga (SHA-256)</summary>
@@ -129,6 +130,30 @@
               <code>certutil -hashfile inti-os-2.0-x86_64.iso SHA256</code></p>
           </details>
         </div>
+      </section>
+
+      <section class="seccion seccion-captura" id="capturas" aria-labelledby="titulo-captura">
+        <p class="antetitulo revelar">Así se ve</p>
+        <h2 class="revelar" id="titulo-captura">Un escritorio limpio desde el primer arranque.</h2>
+        <figure class="captura revelar">
+          <div class="captura-marco">
+            <div class="captura-barra" aria-hidden="true"><span></span><span></span><span></span></div>
+            <picture>
+              <source type="image/webp"
+                srcset="./capturas/escritorio-960.webp 960w, ./capturas/escritorio-1920.webp 1920w"
+                sizes="(max-width: 1160px) 92vw, 1120px" />
+              <img src="./capturas/escritorio-1920.jpg"
+                srcset="./capturas/escritorio-960.jpg 960w, ./capturas/escritorio-1920.jpg 1920w"
+                sizes="(max-width: 1160px) 92vw, 1120px"
+                width="1920" height="1080" loading="lazy" decoding="async"
+                alt="Escritorio de Inti OS 2.0: fondo de Machu Picchu, barra superior con el botón Inicio, la red y el reloj, y un Dock abajo con Archivos, Fotos, Música, Terminal y Ajustes." />
+            </picture>
+          </div>
+          <figcaption>
+            Captura real de Inti OS 2.0 recién arrancado desde la USB, en modo «equipo ligero»
+            (sin tarjeta gráfica). Fondo: Machu Picchu, foto de Fabien Moline (Unsplash).
+          </figcaption>
+        </figure>
       </section>
 
       <section class="seccion" id="beneficios" aria-labelledby="titulo-beneficios">
@@ -254,6 +279,23 @@
         </div>
       </section>
 
+      <section class="seccion" id="opiniones" aria-labelledby="titulo-opiniones">
+        <p class="antetitulo revelar">Opiniones</p>
+        <h2 class="revelar" id="titulo-opiniones">¿Ya lo probaste? Cuéntanos qué tal.</h2>
+        <div class="opiniones revelar" id="lista-opiniones">
+          <div class="opiniones-vacio tarjeta">
+            <div class="opiniones-icono" aria-hidden="true">✎</div>
+            <p>
+              Inti OS 2.0 acaba de publicarse. Sé de los primeros en dejar tu opinión: lo que
+              te gustó y lo que mejorarías nos ayuda a hacerlo mejor para todos.
+            </p>
+            <a class="boton boton-chico" href="https://sourceforge.net/projects/inti-os/reviews/" rel="noopener">
+              Dejar una opinión en SourceForge
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section class="final" aria-labelledby="titulo-final">
         <h2 class="revelar" id="titulo-final">Dale una segunda vida a tu equipo.</h2>
         <a class="boton boton-grande revelar" data-descarga
@@ -264,7 +306,10 @@
 
     <footer class="pie">
       <p>Inti OS es software libre y gratuito. «Inti» significa «sol» en quechua.</p>
-      <p><a href="https://sourceforge.net/projects/inti-os/" rel="noopener">Proyecto en SourceForge</a></p>
+      <p>
+        <a href="https://sourceforge.net/projects/inti-os/" rel="noopener">Proyecto en SourceForge</a> ·
+        <a href="./terminos.html">Términos y condiciones</a>
+      </p>
     </footer>
 
     <script type="module" src="./src/main.ts"></script>
